@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "l6jEMVcatY0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PUP-CITE-L1PC16\\source\\repos\\StudentEnrollmentSystem\\StudentEnrollmentSystem\\StudentEnrollmentSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PUP-CITE-L1PC16\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.32\\microsoft.windowsdesktop.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\PUP-CITE-L1PC16\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.32\\microsoft.netcore.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\PUP-CITE-L1PC16\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.32\\microsoft.aspnetcore.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\PUP-CITE-L1PC16\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.32\\microsoft.netcore.app.host.win-x64.8.0.32.nupkg.sha512"
+  ],
+  "logs": []
+}

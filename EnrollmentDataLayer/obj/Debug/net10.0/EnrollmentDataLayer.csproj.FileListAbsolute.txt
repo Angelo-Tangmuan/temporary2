@@ -1,0 +1,13 @@
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\bin\Debug\net10.0\EnrollmentDataLayer.deps.json
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\bin\Debug\net10.0\EnrollmentDataLayer.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\bin\Debug\net10.0\EnrollmentDataLayer.pdb
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.AssemblyInfo.cs
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.sourcelink.json
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\refint\EnrollmentDataLayer.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\EnrollmentDataLayer.pdb
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentDataLayer\obj\Debug\net10.0\ref\EnrollmentDataLayer.dll

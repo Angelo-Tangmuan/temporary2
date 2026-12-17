@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\bin\Debug\net10.0\EnrollmentBusinessLogic.deps.json
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\bin\Debug\net10.0\EnrollmentBusinessLogic.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\bin\Debug\net10.0\EnrollmentBusinessLogic.pdb
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\bin\Debug\net10.0\EnrollmentDataLayer.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\bin\Debug\net10.0\EnrollmentDataLayer.pdb
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.AssemblyInfo.cs
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.sourcelink.json
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\Enrollme.FCA9BAEB.Up2Date
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\refint\EnrollmentBusinessLogic.dll
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\EnrollmentBusinessLogic.pdb
+C:\Users\user\Desktop\StudentEnrollmentSystem\EnrollmentBusinessLogic\obj\Debug\net10.0\ref\EnrollmentBusinessLogic.dll
